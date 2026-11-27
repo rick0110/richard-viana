@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resume - Richard Viana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Richard Elias Soares Viana</h1>
+<div class="contact">Rio de Janeiro, RJ<span class="sep">|</span>erichardsv1234@gmail.com<span class="sep">|</span><a href="https://www.linkedin.com/in/richard-elias-soares-viana-2875282a8">linkedin.com/in/richard-elias-soares-viana-2875282a8</a><span class="sep">|</span><a href="https://github.com/rick0110">github.com/rick0110</a><span class="sep">|</span><br><a href="https://rick0110.github.io/richard-viana">rick0110.github.io/richard-viana</a></div>
+
+<h2>Summary</h2>
+<p>Sixth-semester student in IMPA Tech's B.Sc. in Mathematics of Technology and Innovation (Data Science emphasis), focused on <strong>computer vision</strong> and <strong>statistical modeling</strong>: a city-scale count of tennis courts from aerial imagery, 3rd place in a satellite image classification hackathon under CubeSat compute constraints, undergraduate research with Vision Transformers on medical images (IDOR/IMPA), and risk modeling for the insurance sector (IMPA × SUSEP, Centro Pi). AI intern at MAG LAB, where I autonomously own the architecture of a generative AI platform in production. I usually implement the core mechanisms of models from scratch. <strong>Available for an internship starting January 2027.</strong></p>
+
+<h2>Education</h2>
+<div class="row"><span><strong>IMPA Tech</strong> · B.Sc. in Mathematics of Technology and Innovation (Data Science emphasis), 6th semester</span><span class="when">Apr 2024 – Apr 2028</span></div>
+
+<h2>Experience</h2>
+<div class="row"><span><strong>AI Intern</strong> · MAG LAB, MAG Group (MAG Seguros)</span><span class="when">Sep 2026 – present</span></div>
+<ul>
+<li>Own the architecture of a generative AI platform that creates personalized marketing pieces (team of three; pilot in Agribusiness): an API as the single gateway to the database and the models, two web apps, automated tests and CI/CD.</li>
+<li>Lead the rollout from pilot to the company's whole sales force: decide when and to whom access is released and negotiate compute resources with IT, Trade Marketing and Governance.</li>
+<li>Image pipeline: composition renderer validated pixel by pixel against the browser engine, photo moderation with a vision model, and background removal with a diffusion model plus chroma keying.</li>
+<li>Build the connectors (MCP) and skills through which AI agents operate the platform. Stack: TypeScript, Next.js, PostgreSQL, Azure AI Foundry, Databricks.</li>
+</ul>
+<div class="row"><span><strong>Undergraduate research in medical imaging</strong> · IDOR (Rede D'Or São Luiz) and IMPA</span><span class="when">Mar 2025 – Oct 2026</span></div>
+<ul>
+<li>Developed SwinAD2Net, a hybrid CNN (atrous convolutions) and Swin Transformer architecture for cervical cytology classification (Herlev, SIPaKMeD), with attention mechanisms implemented from scratch in PyTorch and OpenCV preprocessing.</li>
+<li>Benchmarked it against my own reproduction of a baseline published in 2025 and ran an interpretability study of the image regions each model relies on. <a href="https://github.com/rick0110/cervical_cancer">Code</a></li>
+</ul>
+<div class="row"><span><strong>Research Intern</strong> · IMPA Center for Projects and Innovation (Centro Pi)</span><span class="when">Aug 2026 – Oct 2026</span></div>
+<ul>
+<li>Modeled operational losses per insurer: frequency × severity, detection of regime changes over time (PELT) and MASE backtests.</li>
+<li>Built the infrastructure to fine-tune, test and compare LLMs (PEFT/LoRA) against classification models for routing users in customer service, using low-compute NLP.</li>
+</ul>
+<div class="row"><span><strong>IMPA × SUSEP data analysis project</strong> · Advisor: Prof. Lucas Nissenbaum</span><span class="when">Jan 2026 – Jun 2026</span></div>
+<ul>
+<li>Validated and restructured the regulatory operational-loss dataset with Polars and built the dashboard platform (Flask, D3.js, Plotly.js, Altair) used in insurer solvency analysis.</li>
+</ul>
+<div class="row"><span><strong>Data Science Job Market Observatory</strong> · IMPA Tech extension, Prof. Emílio Vital Brazil</span><span class="when">Oct 2025 – Jun 2026</span></div>
+<ul>
+<li>Built automated collectors (Selenium, Scrapy) that unify listings from several platforms, with embeddings for semantic search and a Flask dashboard. <a href="https://github.com/rick0110/data-sciece-job-observatory">Code</a></li>
+</ul>
+
+<h2>Projects and Competitions</h2>
+<ul>
+<li><strong>Counting outdoor tennis courts in São Paulo, CloudWalk × IMPA Tech challenge (Nov 2026).</strong> YOLO11 oriented-box detector trained on weak OpenStreetMap labels and run over the whole city; a two-phase stratified reference sample turns detections into a design-based count: 793 courts (95% CI 686–917). <a href="https://github.com/rick0110/tennis-courts-sp">Code</a> · <a href="https://github.com/rick0110/tennis-courts-sp/blob/master/docs/paper/paper.pdf">Paper</a></li>
+<li><strong>3rd place, CubeSat Image Classification Hackathon (Apr 2025).</strong> Classifier that prioritizes satellite images on board, within a CubeSat's compute budget. Classical vision + a small CNN with C++ inference (LibTorch): 2.7 ms per image on a single CPU thread, against 290 ms for the GPU state of the art, at 99.98% cross-validated accuracy. Reference: <a href="https://arxiv.org/abs/2408.14865">arXiv:2408.14865</a>.</li>
+<li><strong>Infodengue–Mosqlimate Challenge (Fiocruz).</strong> State-level dengue outbreak forecasting from epidemiological time series and climate variables (SARIMA), feeding a public dashboard. <a href="https://github.com/rick0110/Preditores_da_Picada">Code</a></li>
+<li><strong>Python Raytracer.</strong> Ray tracing engine written from scratch: geometric primitives, measured BRDFs (MERL database), anti-aliasing, shadows and reflections, with a PySide6 scene editor and multiprocess rendering. <a href="https://github.com/rick0110/3d_raster">Code</a></li>
+<li><strong>Agentic Math Solver, AIMO 3 (Kaggle, 2026).</strong> Multi-agent system for olympiad mathematics with small local models (vLLM, Ollama), tool calling, MCP and entropy-based scoring over eight samples; best submission: 38/50. <a href="https://github.com/rick0110/agentic-math-solver">Code</a></li>
+<li><strong>Tacotron2-VAE.</strong> Speech synthesis with an interpretable style latent (attention pooling over the mel-spectrogram against posterior collapse), trained on LJSpeech and VERBO (emotional Portuguese speech). <a href="https://rick0110.github.io/ml2_final_project">Page</a></li>
+</ul>
+
+<h2>Skills</h2>
+<div class="skills">
+<p><strong>Languages:</strong> Python (advanced), C++, SQL, TypeScript/JavaScript, LaTeX</p>
+<p><strong>Computer vision:</strong> PyTorch, OpenCV, CNNs, Vision Transformers (Swin), atrous convolutions, oriented object detection (YOLO11&#8209;OBB), image classification, interpretability, C++ inference (LibTorch)</p>
+<p><strong>Statistics and ML:</strong> scikit-learn, survey sampling, bootstrap, time series (SARIMA, Holt-Winters), change-point detection (PELT), frequency × severity models, backtesting</p>
+<p><strong>LLMs and agents:</strong> PEFT/LoRA fine-tuning, RAG, tool calling, MCP, local inference (vLLM, Ollama)</p>
+<p><strong>Data and engineering:</strong> Pandas, Polars, NumPy, GeoPandas, Shapely, PostgreSQL, Databricks (Fundamentals Accreditation, Oct 2026), Azure AI Foundry, Flask, Plotly, D3.js, Git, CI/CD, Linux</p>
+<p><strong>Spoken languages:</strong> Portuguese (native), English (advanced technical reading)</p>
+</div>
+</body>
+</html>
