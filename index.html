@@ -315,7 +315,7 @@
       <div class="about-grid">
         <div class="reveal">
           <p>I'm an undergraduate at <strong>IMPA Tech</strong> (Instituto de Matemática Pura e Aplicada), in the B.Sc. in Mathematics of Technology and Innovation with an emphasis in Data Science — at the intersection of mathematical modeling, algorithms, and applied AI. I currently work as an AI intern at <strong>MAG LAB</strong> (MAG Group), where I own the architecture of a generative-AI platform in production. Before that came a scientific-initiation project in medical image processing with the IDOR research network, a research internship at IMPA's Center for Projects and Innovation, and a run of competitions, hackathons, and academic-industry partnerships.</p>
-          <p>My main interests are <strong>computer vision</strong> and <strong>generative and agentic AI</strong> — from satellite and medical image classification to multi-agent systems. Alongside that I work across <strong>statistical modeling</strong>, <strong>speech synthesis</strong>, and <strong>computer graphics</strong>, usually implementing the core mechanism myself — attention, rendering, prosody encoders — rather than importing it as a black box.</p>
+          <p>My main interests are <strong>computer vision</strong> and <strong>generative and agentic AI</strong> — from satellite imagery and city-scale object counting to medical image classification and multi-agent systems. Alongside that I work across <strong>statistical modeling</strong>, <strong>speech synthesis</strong>, and <strong>computer graphics</strong>, usually implementing the core mechanism myself — attention, rendering, prosody encoders — rather than importing it as a black box.</p>
         </div>
         <div class="facts reveal">
           <div class="f"><span class="k">Location</span><span class="v">Rio de Janeiro, Brazil</span></div>
@@ -331,6 +331,14 @@
     <div class="wrap">
       <div class="tab reveal"><span class="idx">01</span><h2>Record of work</h2></div>
       <div class="timeline">
+
+        <div class="tl-item reveal">
+          <span class="tl-date">Nov 2026</span>
+          <h3>Counting Outdoor Tennis Courts in São Paulo</h3>
+          <span class="tl-role">CloudWalk × IMPA Tech computer-vision challenge</span>
+          <p>Estimated the number of outdoor tennis courts in São Paulo from aerial imagery: a YOLO11 oriented-box detector trained on weak OpenStreetMap labels with a 3 km block-wise spatial split, run over 20,366 image chips, and calibrated by a two-phase stratified reference sample into a design-based estimate with a bootstrap interval — 793 courts (95% CI 686–917).</p>
+          <a class="see" href="#plate-01">See Plate 01 ↓</a>
+        </div>
 
         <div class="tl-item reveal">
           <span class="tl-date">Sep 2026 — Present</span>
@@ -358,7 +366,7 @@
           <h3>Job Market Data Observatory</h3>
           <span class="tl-role">University extension project · advisor: Prof. Emílio Vital Brazil</span>
           <p>Automated collectors (Selenium, BeautifulSoup, Requests, Scrapy) unify listings across multiple job platforms into one dataset with semantic-search embeddings, feeding a live dashboard.</p>
-          <a class="see" href="#plate-07">See Plate 07 ↓</a>
+          <a class="see" href="#plate-08">See Plate 08 ↓</a>
         </div>
 
         <div class="tl-item reveal">
@@ -366,7 +374,7 @@
           <h3>Infodengue–Mosqlimate Challenge</h3>
           <span class="tl-role">Fiocruz national competition</span>
           <p>State-by-state predictive models for dengue outbreaks from epidemiological time series and climate variables, built on SARIMA and feeding a public dashboard.</p>
-          <a class="see" href="#plate-06">See Plate 06 ↓</a>
+          <a class="see" href="#plate-07">See Plate 07 ↓</a>
         </div>
 
         <div class="tl-item reveal">
@@ -374,7 +382,7 @@
           <h3>Cervical Cytology Classification — SwinAD2Net</h3>
           <span class="tl-role">Scientific initiation → competition · IMPA / IDOR network</span>
           <p>Grew out of a scientific-initiation project in medical imaging. Built a hybrid Swin-Transformer + atrous dense-block architecture on the Herlev and SIPaKMeD datasets, with attention mechanisms implemented from scratch in PyTorch, OpenCV preprocessing, and Tensorboard-tracked training.</p>
-          <a class="see" href="#plate-02">See Plate 02 ↓</a>
+          <a class="see" href="#plate-03">See Plate 03 ↓</a>
         </div>
 
         <div class="tl-item reveal">
@@ -382,7 +390,7 @@
           <h3>CubeSat Image Classification Hackathon — 3rd place</h3>
           <span class="tl-role">Competitor</span>
           <p>Built a classifier for prioritizing satellite imagery under CubeSat-grade compute limits. Pairing classical computer vision with a small CNN beat the GPU-hungry state-of-the-art on latency by two orders of magnitude — 2.7ms vs. 290ms per image on a single CPU thread — while holding 99.98% cross-validated accuracy.</p>
-          <a class="see" href="#plate-01">See Plate 01 ↓</a>
+          <a class="see" href="#plate-02">See Plate 02 ↓</a>
         </div>
 
         <div class="tl-item reveal">
@@ -390,7 +398,7 @@
           <h3>AIMO 3 (Kaggle) — Olympiad Math Reasoning</h3>
           <span class="tl-role">Competitor</span>
           <p>With no budget for large models, orchestrated small pretrained models around external numeric tools and agent calls that verify each derivation step — eight independent samples per problem, resolved by entropy-based scoring. Best submission: 38/50.</p>
-          <a class="see" href="#plate-03">See Plate 03 ↓</a>
+          <a class="see" href="#plate-04">See Plate 04 ↓</a>
         </div>
 
       </div>
@@ -403,7 +411,21 @@
       <div class="plates">
 
         <article class="plate reveal" id="plate-01">
-          <div class="plate-head"><span class="no">Plate 01</span><span class="tag">Computer Vision · Satellite Imagery</span></div>
+          <div class="plate-head"><span class="no">Plate 01</span><span class="tag">Geospatial CV · Survey Statistics</span></div>
+          <div class="plate-body">
+            <h3>Counting São Paulo's Tennis Courts from Aerial Imagery</h3>
+            <p>How many outdoor tennis courts does São Paulo have? An oriented-box detector (YOLO11-OBB) trained on weak OpenStreetMap labels scans all 1,521 km² of the city, and a stratified, exhaustively annotated reference sample turns its detections into a design-based count: <strong>793 courts (95% CI 686–917)</strong>, stable across detector thresholds while raw detections vary nearly threefold. A seven-stage reproducible pipeline from public data, with a paper in English and Portuguese.</p>
+            <div class="chips"><span class="chip">PyTorch</span><span class="chip">YOLO11-OBB</span><span class="chip">GeoPandas / Shapely</span><span class="chip">OpenStreetMap</span><span class="chip">Survey Sampling</span></div>
+            <div class="plate-links">
+              <a href="https://github.com/rick0110/tennis-courts-sp" target="_blank" rel="noopener">Repository ↗</a>
+              <a href="https://github.com/rick0110/tennis-courts-sp/blob/master/docs/paper/paper.pdf" target="_blank" rel="noopener">Paper ↗</a>
+              <a href="https://github.com/rick0110/tennis-courts-sp/blob/master/docs/paper/paper_pt.pdf" target="_blank" rel="noopener">Artigo (PT) ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="plate reveal" id="plate-02">
+          <div class="plate-head"><span class="no">Plate 02</span><span class="tag">Computer Vision · Satellite Imagery</span></div>
           <div class="plate-body">
             <h3>CubeSat Image Classifier — 3rd place</h3>
             <p>A classifier that prioritizes satellite imagery on board, within CubeSat-grade compute limits. Classical computer vision paired with a small CNN, with inference written in C++ on LibTorch: 2.7 ms per image on a single CPU thread against 290 ms for the GPU state of the art, at 99.98% cross-validated accuracy.</p>
@@ -412,8 +434,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-02">
-          <div class="plate-head"><span class="no">Plate 02</span><span class="tag">Computer Vision · Medical Imaging</span></div>
+        <article class="plate reveal" id="plate-03">
+          <div class="plate-head"><span class="no">Plate 03</span><span class="tag">Computer Vision · Medical Imaging</span></div>
           <div class="plate-body">
             <h3>SwinAD2Net — Cervical Cytology Classification</h3>
             <p>A hybrid Swin-Transformer / atrous-convolution architecture for classifying cervical cytology images, benchmarked head-to-head against a from-scratch reproduction of a 2025 published baseline on the Herlev and SIPaKMeD datasets — with a full interpretability study of where each model looks.</p>
@@ -422,8 +444,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-03">
-          <div class="plate-head"><span class="no">Plate 03</span><span class="tag">Agentic AI · LLM Orchestration</span></div>
+        <article class="plate reveal" id="plate-04">
+          <div class="plate-head"><span class="no">Plate 04</span><span class="tag">Agentic AI · LLM Orchestration</span></div>
           <div class="plate-body">
             <h3>Agentic Math Solver</h3>
             <p>A modular multi-agent scaffold for solving olympiad-level math problems, grown out of a Kaggle AIMO 3 entry. Small local models are wired to numeric tools and judge agents, sampled eight ways per problem and resolved by entropy-based scoring — restructured from a monolithic notebook into orchestrator, judge, client, and UI layers.</p>
@@ -432,8 +454,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-04">
-          <div class="plate-head"><span class="no">Plate 04</span><span class="tag">Speech Synthesis · Audio</span></div>
+        <article class="plate reveal" id="plate-05">
+          <div class="plate-head"><span class="no">Plate 05</span><span class="tag">Speech Synthesis · Audio</span></div>
           <div class="plate-body">
             <h3>Tacotron2-VAE — Interpretable Prosody Synthesis</h3>
             <p>A Tacotron 2 + VAE text-to-speech system that replaces the usual reference-encoder pooling with attention pooling over the mel-spectrogram — resisting posterior collapse while making the learned style latent directly interpretable. Trained on LJSpeech and on VERBO for an emotion-conditioned Portuguese voice.</p>
@@ -445,8 +467,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-05">
-          <div class="plate-head"><span class="no">Plate 05</span><span class="tag">Computer Graphics · Rendering</span></div>
+        <article class="plate reveal" id="plate-06">
+          <div class="plate-head"><span class="no">Plate 06</span><span class="tag">Computer Graphics · Rendering</span></div>
           <div class="plate-body">
             <h3>Python Raytracer</h3>
             <p>A raytracing engine written from scratch in Python — spheres, cubes, cylinders, checkerboard and mirror materials, and measured BRDFs from the MERL database — with anti-aliasing, shadows, and reflections, a PySide6 scene editor, and a multiprocess CLI renderer.</p>
@@ -455,8 +477,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-06">
-          <div class="plate-head"><span class="no">Plate 06</span><span class="tag">Public Health · Time Series</span></div>
+        <article class="plate reveal" id="plate-07">
+          <div class="plate-head"><span class="no">Plate 07</span><span class="tag">Public Health · Time Series</span></div>
           <div class="plate-body">
             <h3>Dengue Outbreak Forecasting</h3>
             <p>State-by-state SARIMA models forecasting dengue case counts from InfoDengue surveillance data and climate variables, built for the Fiocruz / Mosqlimate 2025 challenge. Results feed the public Mosqlimate dashboard used by health officials.</p>
@@ -468,8 +490,8 @@
           </div>
         </article>
 
-        <article class="plate reveal" id="plate-07">
-          <div class="plate-head"><span class="no">Plate 07</span><span class="tag">Data Analytics · Web</span></div>
+        <article class="plate reveal" id="plate-08">
+          <div class="plate-head"><span class="no">Plate 08</span><span class="tag">Data Analytics · Web</span></div>
           <div class="plate-body">
             <h3>Job Market Data Observatory</h3>
             <p>An automated observatory for the Brazilian data-jobs market. Scrapers pull listings from multiple sources into a unified dataset with semantic-search embeddings, feeding a Flask dashboard built for the IMPA-Tech extension program.</p>
@@ -495,15 +517,15 @@
         <div class="skill-group">
           <span class="k">Libraries &amp; tools</span>
           <div class="skill-tags">
-            <span>PyTorch</span><span>LibTorch</span><span>Scikit-learn</span><span>OpenCV</span><span>Pandas</span><span>Polars</span><span>NumPy</span>
+            <span>PyTorch</span><span>LibTorch</span><span>Ultralytics YOLO</span><span>Scikit-learn</span><span>OpenCV</span><span>GeoPandas / Shapely</span><span>Pandas</span><span>Polars</span><span>NumPy</span>
             <span>Matplotlib</span><span>Altair</span><span>Plotly</span><span>D3.js</span><span>Flask</span><span>PostgreSQL</span><span>Databricks</span><span>LaTeX</span><span>Git</span>
           </div>
         </div>
         <div class="skill-group">
           <span class="k">ML &amp; AI</span>
           <div class="skill-tags">
-            <span>Computer vision</span><span>Vision Transformers</span><span>LLM fine-tuning — PEFT / LoRA</span><span>RAG</span>
-            <span>Agents &amp; MCP</span><span>vLLM / Ollama</span><span>Time series</span>
+            <span>Computer vision</span><span>Oriented object detection</span><span>Vision Transformers</span><span>LLM fine-tuning — PEFT / LoRA</span><span>RAG</span>
+            <span>Agents &amp; MCP</span><span>vLLM / Ollama</span><span>Time series</span><span>Survey sampling &amp; estimation</span>
           </div>
         </div>
         <div class="skill-group">
